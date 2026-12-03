@@ -1,0 +1,48 @@
+# Week 12 
+
+TOPIC: Sound, Scenes and Game Building 
+CONCEPT: Building a Game Package 
+TERMINOLOGY: Package, build, shipping, development 
+SKILL: Debugging build warnings/errors 
+
+SCHEDULE:
+Q&A Assignment 3
+Quick Clean up
+	- hide play area boundary
+	- collision volume visibility
+	- remove any unneeded actors in the level
+Packaging/Building game
+	- check output log
+	- PIE test
+	- check message log
+	- project settings
+	- platforms -> launch profile (pick custom maps)
+https://dev.epicgames.com/documentation/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine
+
+* Enemy kill zone
+
+Break until 10:10
+
+* Wave complete before next spawn
+* Equip PickUps on enemies to drop
+
+End screen (both for level complete and game over) 
+
+Break until 11:11
+
+Global audio and transitions between levels 
+	- start menu
+	- pause menu
+	- boss
+
+Global audio queue/switch
+	- something that is persistent
+	- game instance
+
+Homework
+Completing Assignment 3 and submitting
+Subject Survey
+
+
+
+
